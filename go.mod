@@ -1,11 +1,11 @@
 module github.com/go-authn/kdcd
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/go-authn/directory v0.17.0
-	github.com/go-authn/kdc v0.10.0
-	github.com/go-authn/secretsource v0.9.0
+	github.com/go-authn/directory v0.27.1
+	github.com/go-authn/kdc v0.13.3
+	github.com/go-authn/secretsource v0.14.1
 	github.com/go-sql-driver/mysql v1.10.1
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/jackc/pgx/v5 v5.12.0
@@ -25,10 +25,15 @@ require (
 	github.com/ebitengine/purego v0.11.2 // indirect
 	github.com/go-asn1-ber/asn1-ber v1.5.8 // indirect
 	github.com/go-authn/harden v0.2.0 // indirect
+	github.com/go-authn/ldap v0.15.0 // indirect
+	github.com/go-authn/sdcreds v0.6.0 // indirect
 	github.com/go-freedesktop/secretservice v0.4.0 // indirect
 	github.com/go-ldap/ldap/v3 v3.4.15 // indirect
 	github.com/go-macos/keychain v0.3.1 // indirect
 	github.com/go-macos/objc v0.11.2 // indirect
+	github.com/go-tpm2/common v0.3.0 // indirect
+	github.com/go-tpm2/devtpm v0.4.0 // indirect
+	github.com/go-tpm2/tpm2 v0.13.0 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
 	github.com/google/go-cmp v0.6.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
@@ -46,9 +51,9 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
 	github.com/zclconf/go-cty v1.19.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
